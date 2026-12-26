@@ -1,0 +1,33 @@
+{
+ "n": 4644,
+ "name": "Circuits & Soldering Curator",
+ "function": "circuits & soldering curator with annotated selection, criteria, personal rankings and local recommendations",
+ "palette": "#2a9d8f",
+ "layout": "bench",
+ "port": 46440,
+ "defaults": [
+  46.0,
+  11.5,
+  2.0,
+  9.0
+ ],
+ "result": [
+  34.5,
+  3.83,
+  29.5,
+  25.0
+ ],
+ "inputs": [
+  "Entries to rank (soldering sessions)",
+  "Already ranked",
+  "Ranked per week",
+  "Weeks of curation"
+ ],
+ "outputs": [
+  "Still to rank",
+  "Needed per week",
+  "Projected ranked",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"34\" cy=\"36\" r=\"9\" fill=\"#2a9d8f\"/><circle cx=\"86\" cy=\"36\" r=\"9\" fill=\"none\" stroke=\"#2a9d8f\" stroke-width=\"6\"/><circle cx=\"60\" cy=\"84\" r=\"9\" fill=\"#2a9d8f\" opacity=\".6\"/><path d=\"M43 36 h34 M38 44 L54 76 M82 44 L66 76\" stroke=\"#2a9d8f\" stroke-width=\"5\"/></svg>"
+}
