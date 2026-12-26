@@ -1,0 +1,10 @@
+name: ara4644
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Circuits & Soldering Curator — circuits & soldering curator with annotated selection, criteria, personal rankings and local recommendations (ARA 4644, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4644:
+    main: src/main.cr
